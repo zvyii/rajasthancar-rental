@@ -1,0 +1,5 @@
+1) github.com par login > New repository > naam: rajsthan-self-drive-car-rental > Public > Create
+2) "uploading an existing file" > is folder ki SAARI files drag karo > Commit
+3) Settings > Pages > Branch: main / root > Save
+4) 1-2 minute baad link: https://<aapka-username>.github.io/rajsthan-self-drive-car-rental/
+5) Client ka domain mile to Settings > Pages > Custom domain mein daalo
